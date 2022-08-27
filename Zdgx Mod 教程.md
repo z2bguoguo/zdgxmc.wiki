@@ -1,5 +1,3 @@
-# Zdgx Mod 教程
-
 # 目录
 
 * [安装并配置Mod](#1-安装Mod)
@@ -79,5 +77,3 @@
       | filename | 文件名，如`Zdgx.jar`，更新目前采用判断文件名是否更改来判断更新   |
       | modid    | 是Mod的`Project ID`![2png](images\2.png) |
       | modname  | Mod下载时的名字                              |
-      
-      
