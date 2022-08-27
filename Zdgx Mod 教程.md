@@ -74,8 +74,8 @@
    
    2. curseforge模式
       
-      | 键        | 介绍                                     |
-      | -------- | -------------------------------------- |
-      | filename | 文件名，如`Zdgx.jar`，更新目前采用判断文件名是否更改来判断更新   |
-      | modid    | 是Mod的`Project ID`![2png](images\2.png) |
-      | modname  | Mod下载时的名字                              |
+      | 键        | 介绍                                   |
+      | -------- | ------------------------------------ |
+      | filename | 文件名，如`Zdgx.jar`，更新目前采用判断文件名是否更改来判断更新 |
+      | modid    | 是Mod的`Project ID`                    |
+      | modname  | Mod下载时的名字![3.png](images\3.png)      |
