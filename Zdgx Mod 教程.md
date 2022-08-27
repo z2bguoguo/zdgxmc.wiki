@@ -18,7 +18,7 @@
 
 2. 运行一遍Minecraft，将会弹出提示框如下图所示，点击确定将会关闭Minecraft。
    
-   ![1.png](D:\mc\modzhizuo\zdgx\文档\1.png)
+   ![1.png](images/1.png)
 
 3. 打开Minecraft目录会发现名为zdgx的文件夹，进入文件夹，会有名为json.json的文件。
 
@@ -79,8 +79,8 @@
   
   - `modid`是Mod的`Project ID` 如下图所示
     
-    ![2.png](D:\mc\modzhizuo\zdgx\文档\2.png)
+    ![2.png](images/2.png)
   
   - `modname`为下载时的名字，如下图所示
     
-    ![3.png](D:\mc\modzhizuo\zdgx\文档\3.png)
+    ![3.png](images/3.png)
