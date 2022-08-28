@@ -1,8 +1,8 @@
 # directory
 
-* [Install and configure the Mod](#1-Install and configure the Mod)
+* [Install and configure the Mod](#1-install-and-configure-the-mod)
 
-* [Configure the link to update the data acquisition](#2-Configure the link to update the data acquisition)
+* [Configure the link to update the data acquisition](#2-configure-the-link-to-update-the-data-acquisition)
 
 # 1. Install and configure the Mod
 
