@@ -4,6 +4,8 @@
 
 * [配置更新数据获取的链接](#2-配置更新数据获取的链接)
 
+* [快速创建更新数据获取的链接](#3-快速创建更新数据获取的链接)
+
 # 1. 安装并配置Mod
 
 1. 选择适合版本的Mod，然后将Mod放入mods文件夹。
@@ -79,3 +81,15 @@
       | filename | 文件名，如`Zdgx.jar`，更新目前采用判断文件名是否更改来判断更新    |
       | modid    | 是Mod的`Project ID`![2.png](images/2.png) |
       | modname  | Mod下载时的名字![3.png](images/3.png)         |
+
+# 3. 快速创建更新数据获取的链接
+
+1. 打开链接[https://z2bguoguo.github.io/zdgxmc/](https://z2bguoguo.github.io/zdgxmc/)。
+
+2. 在`选择mods文件夹`选择mods文件夹。
+
+3. 在`github或者其他的链接`输入链接如，`http://github.com/z2bguoguo/mczdgx/raw/main/`。
+
+4. 点击`提交`。
+
+5. 右侧框中会自动生成json，复制即可。

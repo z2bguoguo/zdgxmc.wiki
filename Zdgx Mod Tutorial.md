@@ -4,6 +4,8 @@
 
 * [Configure the link to update the data acquisition](#2-configure-the-link-to-update-the-data-acquisition)
 
+* [Quickly create links to update data fetch](#3-Quickly create links to update data fetch)
+
 # 1. Install and configure the Mod
 
 1. Select the Mod that fits the version, and then place the Mod in the MODS folder.
@@ -79,3 +81,15 @@
       | filename | File names, such as`zdgx.jar`, are currently updated by determining whether the file name has changed |
       | modid    | Is the Mod`Project ID`![2.png](images/2.png)                                                          |
       | modname  | The name of the Mod when downloaded![3.png](images/3.png)                                             |
+
+# 3. Quickly create links to update data fetch
+
+1. Open the link[https://z2bguoguo.github.io/zdgxmc/](https://z2bguoguo.github.io/zdgxmc/).
+
+2. In`选择mods文件夹`Select the MODS folder.
+
+3. In`github或者其他的链接`Input links such as，`http://github.com/z2bguoguo/mczdgx/raw/main/`.
+
+4. Click on the`提交`.
+
+5. Json is automatically generated in the right box, and you can copy it.
