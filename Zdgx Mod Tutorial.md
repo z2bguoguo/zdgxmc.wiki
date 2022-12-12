@@ -1,10 +1,10 @@
-# 目录
+# Directory
 
-- [Install and configure the Mod](#1-Install and configure the Mod)
+- [Install and configure the Mod](#1-Install-and-configure-the-Mod)
 
-- [Configure the link to get the update data](#2-Configure the link to get the update data)
+- [Configure the link to get the update data](#2-Configure-the-link-to-get-the-update-data)
 
-- [Quickly create a link to update the data fetch](#3-Quickly create a link to update the data fetch)
+- [Quickly create a link to update the data fetch](#3-Quickly-create-a-link-to-update-the-data-fetch)
 
 # 1. Install and configure the Mod
 
