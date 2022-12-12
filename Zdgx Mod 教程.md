@@ -60,7 +60,8 @@
            "method":"curseforge",
            "filename":"....",
            "modid":"...",
-           "modname":"..."
+           "modname":"...",
+           "md5":"..."
        }
    ]
    ```
@@ -87,6 +88,7 @@
       | filename | 文件名，如`Zdgx.jar`，更新目前采用判断文件名是否更改来判断更新    |
       | modid    | 是Mod的`Project ID`![2.png](images/2.png) |
       | modname  | Mod下载时的名字![3.png](images/3.png)         |
+      | md5      | Mod文件的md5，更新目前采用判断md5是否更改来判断更新          |
 
 # 3. 快速创建更新数据获取的链接
 
